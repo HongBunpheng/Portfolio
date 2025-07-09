@@ -10,7 +10,7 @@
     {
         id: 1,
         title: "Trip Trek Mobile App",
-        subtitle: "A mobile travel planner app with journaling and booking features.",
+        subtitle: "A mobile travel planner app with journaling and budget features.",
         github: "https://github.com/HongBunpheng/Trip-Trek-mobile-.git",
         images: [
             { src: "/images/triptrek-mobile/1tm.png", label: "Home Screen" },
@@ -71,7 +71,7 @@
     {
         id: 5,
         title: "E-commerce Web",
-        subtitle: "An online skincare store built with HTML/CSS and PHP.",
+        subtitle: "An online skincare store built with HTML/CSS.",
         github: "https://github.com/HongBunpheng/E-commerce.git",
         images: [
             { src: "/images/e-commerce-web/1ecw.png", label: "Home Page #1" },
@@ -81,7 +81,7 @@
     {
         id: 6,
         title: "The Text-Board",
-        subtitle: "A note-taking and sharing application.",
+        subtitle: "Like a LED text board that is auto scrolling.",
         github: "https://github.com/HongBunpheng/The-Text-Board.git",
         video: "/video/v1.mp4"
     },
