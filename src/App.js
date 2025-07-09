@@ -7,6 +7,11 @@ import ProjectsSection from "./components/ProjectsSection";
 
 gsap.registerPlugin(ScrollTrigger);
 
+// image list
+const images = [
+  { src: "/images/bg.png", label: "Hero" },
+];
+
 function App() {
   const aboutRef = useRef(null);
   const projectsRef = useRef(null);
@@ -65,27 +70,19 @@ function App() {
     );
   }, []);
 
-  gsap.fromTo(
-    contactRef.current,
-    { y: 100, opacity: 0 },
-    {
-      y: 0,
-      opacity: 1,
-      duration: 1.2,
-      ease: "power3.out",
-      scrollTrigger: {
-        trigger: contactRef.current,
-        start: "top 80%",
-        end: "top 40%",
-        scrub: true,
-      },
-    }
-  );
-
   return (
     <div>
-      {/* Header */}
-      <header className="hero-section text-white d-flex flex-column justify-content-center align-items-center text-center position-relative">
+      {/* Hero Section */}
+      <header
+        className="hero-section text-white d-flex flex-column justify-content-center align-items-center text-center position-relative"
+        style={{
+          backgroundImage: `url(${images[0].src})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+          height: "100vh",
+        }}
+      >
         <div className="top-info-bar px-4 py-2 d-flex justify-content-between align-items-center position-absolute top-0 start-50 translate-middle-x mt-3">
           <div className="d-flex align-items-center">
             <strong>HONG BUNPHENG's PORTFOLIO</strong>
@@ -146,25 +143,15 @@ function App() {
                 Hi there! I’m <strong>Hong Bunpheng</strong>, a 4th-year
                 Information Technology student with a growing passion for
                 software development, mobile applications, and UX/UI design.
-                I’ve spent the last few years building real skills through
-                hands-on school projects—some involved writing code, others
-                focused on designing beautiful and user-friendly interfaces.
               </p>
               <div className="about-box p-4 my-4 rounded-4">
                 <p className="mb-1">I’ve worked on:</p>
                 <ul className="ps-3">
                   <li>Mobile apps (both design and development)</li>
+                  <li>Web dev projects (from scratch & improvements)</li>
+                  <li>UX/UI design with Figma (wireframes, design systems)</li>
                   <li>
-                    Web development projects (some from scratch, some improving
-                    existing code)
-                  </li>
-                  <li>
-                    UX/UI design using Figma, creating wireframes, prototypes,
-                    and design systems
-                  </li>
-                  <li>
-                    Technologies I’m familiar with: Flutter, Vue.js, Laravel,
-                    HTML/CSS, and Docker
+                    Familiar with: Flutter, Vue.js, Laravel, HTML/CSS, Docker
                   </li>
                 </ul>
               </div>
@@ -178,16 +165,27 @@ function App() {
       </section>
 
       {/* Projects Section */}
-      <ProjectsSection></ProjectsSection>
+      <ProjectsSection ref={projectsRef} />
 
       {/* Contact Section */}
-      <section id="contact" className="contact-section" ref={contactRef}>
-        {/* Name box */}
+      <section
+        id="contact"
+        className="contact-section text-white d-flex flex-column justify-content-center align-items-center text-center"
+        ref={contactRef}
+        style={{
+          backgroundImage: `url(${images[0].src})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+          height: "100vh",
+        }}
+      >
         <div className="name-box">
-          <h1>HONG BUNPHENG</h1>
+          <h1 style={{ fontSize: "6rem", fontWeight: "bold" }}>
+            HONG BUNPHENG
+          </h1>
         </div>
 
-        {/* Time */}
         <p className="local-time">
           Local time —{" "}
           <strong>
@@ -199,12 +197,19 @@ function App() {
           </strong>
         </p>
 
-        {/* Links */}
         <div className="links-grid">
-          <a href="https://www.instagram.com/_zacc______?igsh=MWs3b2dpbnQ3bnNkMg%3D%3D&utm_source=qr" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.instagram.com/_zacc______?igsh=MWs3b2dpbnQ3bnNkMg%3D%3D&utm_source=qr"
+            target="_blank"
+            rel="noreferrer"
+          >
             Instagram
           </a>
-          <a href="https://www.linkedin.com/in/hong-bunpheng-851557280?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.linkedin.com/in/hong-bunpheng-851557280?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn
           </a>
           <a href="mailto:hongbunpheng89@gmail.com">Email Me</a>
@@ -217,7 +222,6 @@ function App() {
           </a>
         </div>
 
-        {/* Copyright */}
         <p className="copyright">
           © {new Date().getFullYear()} HONG BUNPHENG. ALL RIGHTS RESERVED.
         </p>

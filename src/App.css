@@ -31,7 +31,6 @@ body {
 
 .hero-section {
   height: 100vh;
-  background-image: url('C:\Portfolio\my-portfolio\public\images\bg.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -265,7 +264,6 @@ section {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-image: url('C:\Portfolio\my-portfolio\public\images\bg.png');
   padding: 60px 20px;
   text-align: center;
 }
