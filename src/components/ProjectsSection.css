@@ -1,0 +1,145 @@
+    .projects-section {
+    background: #f4f4f4;
+    padding: 6rem 0;
+    transition: all 0.8s ease;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .projects-box {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    }
+
+    .projects-box strong {
+    color: #222;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+    display: inline-block;
+    }
+
+    .projects-box p {
+    color: #555;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    }
+
+    .project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 2rem;
+    }
+
+    @media (min-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    }
+
+    .project-card {
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+    border: 1px solid #ffeca0;
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+    }
+
+    .project-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+    opacity: 0;
+    z-index: 0;
+    transition: 0.6s;
+    }
+
+    .project-card:hover::before {
+    opacity: 0.12;
+    }
+
+    .project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.1);
+    }
+
+    .project-card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e1e1e;
+    margin-bottom: 0.4rem;
+    position: relative;
+    z-index: 1;
+    }
+
+    .project-card p {
+    color: #666;
+    font-size: 0.95rem;
+    position: relative;
+    z-index: 1;
+    }
+
+    /* Title style */
+    .projects-section h1.display-3 {
+    font-weight: 800;
+    font-size: 3.5rem;
+    color: #1b1b1b;
+    }
+
+    /* Fade-in animation */
+    .animate-fade {
+    animation: fadeUp 0.8s ease-in-out both;
+    }
+
+    @keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    }
+    /* Responsive adjustments */
+
+    .projects-sticky-wrapper {
+    position: relative;
+    height: 0; /* no space taken */
+    }
+
+    .projects-fixed-title {
+    position: fixed;
+    top: 80px; /* or your navbar height */
+    left: 50px;
+    font-size: 3rem;
+    font-weight: bold;
+    z-index: 1000;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+    }
+
+    /* When not in viewport anymore, hide title */
+    .projects-section.out-of-view .projects-fixed-title {
+    opacity: 0;
+    transform: translateY(-20px);
+    }
+
+
+

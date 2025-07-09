@@ -1,0 +1,90 @@
+    .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 10px;
+    }
+
+    .modal-box {
+    background: #fff;
+    border-radius: 8px;
+    padding: 2rem;
+    max-width: 600px;
+    width: 90%;
+    position: relative;
+    animation: fadeInUp 0.4s ease;
+    font-family: 'Raleway', sans-serif;
+    }
+
+    .modal-box h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    }
+
+    .modal-box p {
+    margin: 1rem 0;
+    color: #444;
+    }
+
+    .modal-image {
+    max-width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    }
+
+    .modal-video {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    }
+
+    .image-label {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: #ccc;
+    }
+
+    /* Optional: add zoom on hover effect */
+    .modal-image:hover {
+    transform: scale(1.02);
+    }
+
+    .modal-links a {
+    margin-right: 1rem;
+    color: #000;
+    font-weight: 500;
+    text-decoration: underline;
+    }
+
+    .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-size: 1.5rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    }
+
+    @keyframes fadeInUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    }
