@@ -8,9 +8,7 @@ import ProjectsSection from "./components/ProjectsSection";
 gsap.registerPlugin(ScrollTrigger);
 
 // image list
-const images = [
-  { src: "/images/bg.png", label: "Hero" },
-];
+const images = [{ src: "/images/bg.png", label: "Hero" }];
 
 function App() {
   const aboutRef = useRef(null);
@@ -181,8 +179,10 @@ function App() {
         }}
       >
         <div className="name-box">
-          <h1 style={{ fontSize: "6rem", fontWeight: "bold" }}>
-            HONG BUNPHENG
+          <h1 className="name-title">
+            <span>HONG</span>
+            <span>BUN</span>
+            <span>PHENG</span>
           </h1>
         </div>
 

@@ -275,11 +275,47 @@ section {
   margin-bottom: 20px;
   border-radius: 15px;
   border: 1px solid #282120;
-  background-color: rgba(255, 255, 255, 0.1); /* transparent look */
+  background-color: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   color: #282120;
   transition: all 0.3s ease-in-out;
+  word-break: break-word; /* ✅ Prevent overflow */
+}
+
+.name-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  text-align: center;
+  padding: 20px 30px;
+  border-radius: 20px;
+  border: 1px solid #282120;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #282120;
+  transition: all 0.3s ease-in-out;
+}
+
+.name-title span {
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+@media (min-width: 768px) {
+  .name-title span {
+    font-size: 4.5rem;
+  }
+
+  .name-title {
+    flex-direction: row;
+    gap: 1rem;
+    padding: 20px 40px;
+  }
 }
 
 .local-time {
@@ -325,8 +361,12 @@ section {
 /* ✅ Responsive tweaks */
 @media (max-width: 768px) {
   .name-box h1 {
-    font-size: 3rem;
+    font-size: 2rem;
     padding: 10px 25px;
+  }
+
+  .name-title span {
+    font-size: 3.5rem;
   }
 
   .local-time {
@@ -342,8 +382,10 @@ section {
 
 @media (max-width: 480px) {
   .name-box h1 {
-    font-size: 2.2rem;
-    padding: 8px 20px;
+    font-size: 1.5rem;
+    padding: 15px;
+    text-align: center;
+    word-break: break-word;
   }
 
   .links-grid {
