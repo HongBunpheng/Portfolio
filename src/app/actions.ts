@@ -1,0 +1,11 @@
+'use server';
+import { revalidatePath } from 'next/cache';
+import { redirect } from 'next/navigation';
+import { serverClient, requireOwner } from '@/lib/supabase';
+import { siteSchema } from '@/lib/schema';
+export async function login(form:FormData){const db=await serverClient();const email=String(form.get('email')||'');const password=String(form.get('password')||'');const {error}=await db.auth.signInWithPassword({email,password});if(error)return {error:'Sign-in failed. Check your email and password.'};try{await requireOwner();}catch{await db.auth.signOut();return {error:'This account is not an authorized site owner.'};}redirect('/admin');}
+export async function logout(){const db=await serverClient();await db.auth.signOut();redirect('/');}
+export async function saveDraft(content:unknown,version:number){try{await requireOwner();const parsed=siteSchema.parse(content);const db=await serverClient();const {data,error}=await db.rpc('save_draft',{document:parsed,expected_version:version});if(error)throw new Error(error.message);revalidatePath('/admin');return {version:data as number};}catch(e){return {error:e instanceof Error?e.message:'Save failed'};}}
+export async function publishDraft(version:number){try{await requireOwner();const db=await serverClient();const {data,error}=await db.rpc('publish_draft',{expected_version:version});if(error)throw new Error(error.message);revalidatePath('/','layout');return {version:data as number};}catch(e){return {error:e instanceof Error?e.message:'Publish failed'};}}
+export async function discardDraft(version:number){try{await requireOwner();const db=await serverClient();const {data,error}=await db.rpc('discard_draft',{expected_version:version});if(error)throw new Error(error.message);revalidatePath('/admin');return {version:data as number};}catch(e){return {error:e instanceof Error?e.message:'Discard failed'};}}
+export async function restoreRevision(id:string,version:number){try{await requireOwner();const db=await serverClient();const {data,error}=await db.rpc('restore_revision',{revision_id:id,expected_version:version});if(error)throw new Error(error.message);revalidatePath('/admin');return {version:data as number};}catch(e){return {error:e instanceof Error?e.message:'Restore failed'};}}
