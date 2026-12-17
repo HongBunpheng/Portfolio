@@ -12,6 +12,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@floating-ui/dom": "^1.8.0",
     "@radix-ui/react-slot": "latest",
     "@supabase/ssr": "latest",
     "@supabase/supabase-js": "latest",
@@ -37,5 +38,8 @@
     "@types/react-dom": "latest",
     "tsx": "latest",
     "typescript": "latest"
+  },
+  "optionalDependencies": {
+    "@emnapi/wasi-threads": "^1.2.3"
   }
 }
