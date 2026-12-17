@@ -7,6 +7,8 @@ test('real identity, selected work, and desktop visual',async({page})=>{
  await expect(page.locator('.project-card')).toHaveCount(4);
  await expect(page.locator('body')).not.toContainText('Your professional story belongs here');
  await expect(page.getByRole('img',{name:'Profile photo placeholder'})).toBeVisible();
+ await page.getByRole('button',{name:'Switch to dark theme'}).click();
+ await page.getByRole('button',{name:'Switch to light theme'}).click();
  mkdirSync('output',{recursive:true});await page.screenshot({path:'output/portfolio-desktop.png'});await page.screenshot({path:'output/portfolio-full.png',fullPage:true});
  expect(errors).toEqual([]);
 });
