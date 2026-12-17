@@ -1,0 +1,4 @@
+'use client';
+import { useState } from 'react';
+import { login } from '@/app/actions';
+export function LoginForm(){const [error,setError]=useState('');const [busy,setBusy]=useState(false);return <form className="login-form" action={async form=>{setBusy(true);setError('');try{const result=await login(form);if(result?.error)setError(result.error);}catch(e){if(e instanceof Error&&e.message.includes('NEXT_REDIRECT'))throw e;setError('Sign-in is unavailable. Check your Supabase connection.');}finally{setBusy(false);}}}><label>Email<input type="email" name="email" required autoComplete="username"/></label><label>Password<input type="password" name="password" required autoComplete="current-password"/></label><button className="button" disabled={busy}>{busy?'Signing in…':'Sign in to your studio ↗'}</button><p role="alert">{error}</p></form>;}

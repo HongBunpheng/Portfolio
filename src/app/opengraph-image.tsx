@@ -1,0 +1,4 @@
+import { ImageResponse } from 'next/og';
+import { getContent } from '@/lib/content';
+export const size={width:1200,height:630};export const contentType='image/png';
+export default async function Image(){const {content}=await getContent();return new ImageResponse(<div style={{display:'flex',flexDirection:'column',background:content.settings.palette.olive,color:content.settings.accent,width:'100%',height:'100%',padding:65,justifyContent:'space-between',fontFamily:'sans-serif'}}><span style={{fontSize:24,color:'#fffef5'}}>{content.settings.wordmark} · {content.settings.copy.heroLabel}</span><span style={{fontSize:100,lineHeight:1,letterSpacing:-8}}>{content.sections.find(s=>s.kind==='hero')?.title||content.settings.seoTitle}</span><span style={{fontSize:22,color:'#fffef5'}}>{content.settings.name} · Phnom Penh, Cambodia</span></div>,size);}
