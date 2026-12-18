@@ -2,7 +2,7 @@ import { test,expect } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
 test('real identity, selected work, and desktop visual',async({page})=>{
  const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
- await page.goto('/');await expect(page.getByRole('heading',{level:1})).toHaveText('Business clarity. Digital possibility.');
+ await page.goto('/',{waitUntil:'networkidle'});await expect(page.getByRole('heading',{level:1})).toHaveText('Business clarity. Digital possibility.');
  await expect(page.getByRole('heading',{name:'Hong Bunpheng',exact:true})).toBeVisible();
  await expect(page.locator('.project-card')).toHaveCount(4);
  await expect(page.locator('body')).not.toContainText('Your professional story belongs here');
