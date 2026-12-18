@@ -24,7 +24,7 @@ export const seedContent: SiteContent = {
     "theme": "light",
     "spacing": "comfortable",
     "buttonStyle": "pill",
-    "cv": "",
+    "cv": "/documents/hong-bunpheng-cv.pdf",
     "socials": [
       {
         "label": "Instagram",
