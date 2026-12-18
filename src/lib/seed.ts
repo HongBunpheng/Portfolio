@@ -486,7 +486,7 @@ export const seedContent: SiteContent = {
           "id": "the-idea",
           "type": "text",
           "title": "The idea",
-          "body": "TripTrek is an academic travel-planning platform built between March and June 2025. The web and mobile experiences bring together destination discovery, travel journals and budget features."
+          "body": "TripTrek is an academic travel-planning platform built between March and June 2025. The web and mobile experiences bring together destination discovery, travel journals and budget features. The original mobile screens also show place details and ratings, while the web experience includes a game page."
         },
         {
           "id": "my-contribution",
@@ -579,7 +579,7 @@ export const seedContent: SiteContent = {
           "id": "my-contribution",
           "type": "text",
           "title": "My contribution",
-          "body": "I coordinated project planning, development activities, task assignments and deliverables. I helped maintain communication between the client and technical team to support alignment with business requirements and project objectives."
+          "body": "I coordinated project planning, development activities, task assignments and deliverables. My role connected day-to-day follow-up with client communication, helping the technical team stay aligned with business requirements and project objectives."
         },
         {
           "id": "a-focus-on-alignment",
@@ -697,7 +697,7 @@ export const seedContent: SiteContent = {
           "id": "business-and-technical-alignment",
           "type": "text",
           "title": "Business and technical alignment",
-          "body": "I translate business requirements into functional specifications and collaborate with technical teams. This page summarizes my ongoing responsibilities rather than presenting an unnamed client engagement as a completed project."
+          "body": "I translate business requirements into functional specifications and collaborate with technical teams. The work spans ERP and custom digital solutions, connecting client discussions, scope definition, estimates and proposals with technical delivery."
         }
       ],
       "links": [],
