@@ -9,13 +9,13 @@ export const seedContent: SiteContent = {
     "description": "I connect business needs with technology, turning client challenges into practical digital solutions.",
     "seoTitle": "Hong Bunpheng — Business, design & digital possibility",
     "seoDescription": "Business Analyst at Codingate Technology. Explore Hong Bunpheng’s work in business analysis, solution consulting, project coordination and full-stack development.",
-    "accent": "#facc15",
+    "accent": "#dfd6ae",
     "palette": {
-      "lightBackground": "#fffaf0",
-      "lightText": "#242b24",
-      "darkBackground": "#151d18",
-      "darkText": "#f7f7f0",
-      "olive": "#26231a"
+      "lightBackground": "#f6f4ea",
+      "lightText": "#274245",
+      "darkBackground": "#1b3032",
+      "darkText": "#f1edda",
+      "olive": "#274245"
     },
     "portrait": "",
     "portraitAlt": "Hong Bunpheng, Business Analyst",
@@ -26,6 +26,10 @@ export const seedContent: SiteContent = {
     "buttonStyle": "pill",
     "cv": "",
     "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/_zacc______/"
+      },
       {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/hong-bunpheng-851557280"
@@ -76,7 +80,7 @@ export const seedContent: SiteContent = {
       "contactSubmit": "Send message",
       "expandExpertise": "What this involves",
       "collapseExpertise": "Close details",
-      "heroRole": "Business Analyst at Codingate Technology",
+      "heroRole": "Business Analyst",
       "heroNote": "A technical foundation. A business perspective. A human approach.",
       "educationTitle": "Built on a technical foundation.",
       "location": "Phnom Penh, Cambodia",
@@ -615,9 +619,9 @@ export const seedContent: SiteContent = {
         "Laravel APIs",
         "API integration"
       ],
-      "color": "#e6e1d4",
-      "cover": "",
-      "alt": "SMIS — EFI, ITC — editorial project overview",
+      "color": "#dceaf0",
+      "cover": "/images/projects/efi/timetables.jpg",
+      "alt": "EFI mobile app showing the timetables screen",
       "position": 50,
       "visual": "dashboard",
       "blocks": [
@@ -640,10 +644,25 @@ export const seedContent: SiteContent = {
           "body": "The role connected a Flutter frontend to an existing API layer. My contribution focused on mobile application features and integration rather than ownership of the entire academic management platform."
         },
         {
-          "id": "presentation-note",
-          "type": "text",
-          "title": "Presentation note",
-          "body": "This overview is based on my updated CV. The project cover is an editorial summary; internal application screenshots and student information are not included."
+          "id": "scheduling-screens",
+          "type": "gallery",
+          "title": "Scheduling on mobile",
+          "body": "/images/projects/efi/timetables.jpg\n/images/projects/efi/schedule.jpg\n/images/projects/efi/add-timetable.jpg\n/images/projects/efi/add-timeslot.jpg",
+          "alt": "EFI mobile scheduling screen"
+        },
+        {
+          "id": "program-screens",
+          "type": "gallery",
+          "title": "Programs and generations",
+          "body": "/images/projects/efi/assign-programs.jpg\n/images/projects/efi/add-generation.jpg",
+          "alt": "EFI mobile program administration screen"
+        },
+        {
+          "id": "dashboard-screens",
+          "type": "gallery",
+          "title": "Welcome and dashboard",
+          "body": "/images/projects/efi/welcome.jpg\n/images/projects/efi/dashboard.jpg",
+          "alt": "EFI mobile app screen"
         }
       ],
       "links": [],
@@ -798,7 +817,7 @@ export const seedContent: SiteContent = {
     {
       "id": "skincare-store",
       "slug": "skincare-store",
-      "title": "A storefront for skincare",
+      "title": "A storefront for clothing",
       "description": "An early e-commerce interface exploring layout, presentation and frontend fundamentals.",
       "category": "Development",
       "industry": "E-commerce · Learning project",
@@ -812,7 +831,7 @@ export const seedContent: SiteContent = {
       ],
       "color": "#eaddd5",
       "cover": "/images/projects/e-commerce-web/1ecw.png",
-      "alt": "A storefront for skincare — original project screenshot",
+      "alt": "A storefront for clothing — original project screenshot",
       "position": 50,
       "visual": "dashboard",
       "blocks": [
@@ -820,14 +839,14 @@ export const seedContent: SiteContent = {
           "id": "the-project",
           "type": "text",
           "title": "The project",
-          "body": "An online skincare store interface built with HTML and CSS, documented in my original portfolio."
+          "body": "An online clothing store interface built with HTML and CSS, documented in my original portfolio."
         },
         {
           "id": "original-storefront-screens",
           "type": "gallery",
           "title": "Original storefront screens",
           "body": "/images/projects/e-commerce-web/1ecw.png\n/images/projects/e-commerce-web/2ecw.png",
-          "alt": "Original skincare storefront interface"
+          "alt": "Original clothing storefront interface"
         }
       ],
       "links": [
@@ -856,8 +875,8 @@ export const seedContent: SiteContent = {
         "Scrolling text"
       ],
       "color": "#dce2d6",
-      "cover": "",
-      "alt": "The Text-Board — editorial project overview",
+      "cover": "/images/projects/text-board-cover.jpg",
+      "alt": "The Text-Board interface with a scrolling LED text display",
       "position": 50,
       "visual": "dashboard",
       "blocks": [

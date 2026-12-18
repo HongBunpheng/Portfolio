@@ -7,8 +7,6 @@ test('real identity, selected work, and desktop visual',async({page})=>{
  await expect(page.locator('.project-card')).toHaveCount(4);
  await expect(page.locator('body')).not.toContainText('Your professional story belongs here');
  await expect(page.getByRole('img',{name:'Profile photo placeholder'})).toBeVisible();
- await page.getByRole('button',{name:'Switch to dark theme'}).click();
- await page.getByRole('button',{name:'Switch to light theme'}).click();
  mkdirSync('output',{recursive:true});await page.screenshot({path:'output/portfolio-desktop.png'});await page.screenshot({path:'output/portfolio-full.png',fullPage:true});
  expect(errors).toEqual([]);
 });
@@ -30,6 +28,6 @@ test('mobile navigation, overflow, process, and theme',async({page})=>{
  await page.setViewportSize({width:320,height:740});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
 });
 test('professional overviews and an honest contact path',async({page})=>{
- await page.goto('/work/toyota-cambodia');await expect(page.getByRole('heading',{level:1})).toHaveText('Toyota Cambodia');await expect(page.getByText('EDITORIAL OVERVIEW · NOT A PRODUCT SCREENSHOT')).toBeVisible();
- await page.goto('/');await expect(page.getByRole('button',{name:'Open email draft',exact:true})).toBeVisible();await expect(page.getByRole('link',{name:'hongbunpheng89@gmail.com',exact:true})).toHaveAttribute('href','mailto:hongbunpheng89@gmail.com');
+ await page.goto('/work/toyota-cambodia');await expect(page.getByRole('heading',{level:1})).toHaveText('Toyota Cambodia');await expect(page.getByRole('heading',{name:'The context'})).toBeVisible();
+ await page.goto('/');await expect(page.getByRole('link',{name:'Instagram',exact:false})).toBeVisible();await page.getByText('Send a message by email').click();await expect(page.getByRole('button',{name:'Open email draft',exact:true})).toBeVisible();await expect(page.getByRole('link',{name:'hongbunpheng89@gmail.com',exact:true})).toHaveAttribute('href','mailto:hongbunpheng89@gmail.com');
 });

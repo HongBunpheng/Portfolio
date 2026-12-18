@@ -13,7 +13,7 @@ Updated from the user-supplied CV and old portfolio repository on 17 December 20
 
 The CV supplies the name, Business Analyst positioning, employer and role history, professional engagements, TripTrek academic project, education, languages, phone, and email. The CV groups Codingate roles under January 2026–present; the nested January–September and September–present periods are interpreted within 2026. It lists SMIS July–October 2025 and TripTrek March–June 2025.
 
-The old repository supplies the original project screenshots, Text-Board demonstration video, repository links, LinkedIn URL, and descriptions for Flutter Product CRUD, Jai Adventure, the skincare storefront, and Text-Board. Archive projects with no confirmed year use “Portfolio archive” rather than an invented date.
+The old repository supplies the original project screenshots, Text-Board demonstration video, repository links, LinkedIn URL, and descriptions for Flutter Product CRUD, Jai Adventure, the clothing storefront, and Text-Board. Archive projects with no confirmed year use “Portfolio archive” rather than an invented date.
 
 The CV portrait was extracted from its original embedded JPEG without generating a new likeness. The updated CV is available at `/documents/hong-bunpheng-cv.pdf`.
 
